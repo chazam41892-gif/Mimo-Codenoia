@@ -1,0 +1,32 @@
+[
+  { 
+    "name": "Spark Brain", 
+    "minXp": 0, 
+    "icon": "✨🧠", 
+    "description": "First light of logic. The learner is waking up the forge." 
+  },
+  { 
+    "name": "Glow Brain", 
+    "minXp": 100, 
+    "icon": "💡🧠", 
+    "description": "Patterns begin connecting. Concepts are starting to stick." 
+  },
+  { 
+    "name": "Lightning Brain", 
+    "minXp": 300, 
+    "icon": "⚡🧠", 
+    "description": "Debug reflexes sharpen. Momentum becomes visible." 
+  },
+  { 
+    "name": "Tree-of-Code Brain", 
+    "minXp": 700, 
+    "icon": "🌳🧠", 
+    "description": "Languages branch into a real developer skill tree." 
+  },
+  { 
+    "name": "Cosmic Architect Brain", 
+    "minXp": 1500, 
+    "icon": "🌌🧠", 
+    "description": "The learner can design, build, debug, and ship with confidence." 
+  }
+]

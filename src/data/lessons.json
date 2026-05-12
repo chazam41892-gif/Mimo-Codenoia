@@ -1,0 +1,226 @@
+[
+  {
+    "id": 1,
+    "language": "Python",
+    "title": "Summon Your First Variable",
+    "type": "Micro Quest",
+    "difficulty": "Easy",
+    "xp": 25,
+    "prompt": "Store your name in a variable and print it.",
+    "starterCode": "# Store your name in a variable\nname = \"\"\n# Print the name variable\nprint(name)",
+    "solution": "# Store your name in a variable\nname = \"HaChazal\"\n# Print the name variable\nprint(name)",
+    "hints": [
+      "A variable holds a value under a name.",
+      "Put text inside quotes (e.g., \"Name\").",
+      "The print function displays the variable contents."
+    ]
+  },
+  {
+    "id": 2,
+    "language": "JavaScript",
+    "title": "Function Spellcraft",
+    "type": "Build Quest",
+    "difficulty": "Medium",
+    "xp": 40,
+    "prompt": "Create a function that returns a personalized greeting.",
+    "starterCode": "/**\n * Generates a personalized greeting\n */\nfunction greet(name) {\n  // return greeting here\n}",
+    "solution": "/**\n * Generates a personalized greeting\n */\nfunction greet(name) {\n  return `Welcome, ${name}!`\n}",
+    "hints": [
+      "A function can receive a parameter inside the parentheses.",
+      "The 'return' keyword sends a value back to where the function was called.",
+      "Template literals use backticks (`) and ${} for variables."
+    ]
+  },
+  {
+    "id": 3,
+    "language": "React",
+    "title": "Build a Living Button",
+    "xp": 55,
+    "difficulty": "Medium",
+    "type": "UI Quest",
+    "prompt": "Make a button that increments a counter state when clicked.",
+    "starterCode": "const [count, setCount] = useState(0)\nreturn <button>Clicked {count} times</button>",
+    "solution": "const [count, setCount] = useState(0)\nreturn <button onClick={() => setCount(count + 1)}>Clicked {count} times</button>",
+    "hints": [
+      "Buttons use the onClick prop for event handling.",
+      "setCount is the function that updates the state.",
+      "Use an arrow function: () => setCount(count + 1)"
+    ]
+  },
+  {
+    "id": 4,
+    "language": "Rust",
+    "title": "The Ownership Trial",
+    "xp": 80,
+    "difficulty": "Hard",
+    "type": "Boss Prep",
+    "prompt": "Fix a borrowing error by passing a reference instead of moving ownership.",
+    "starterCode": "fn main() {\n  let name = String::from(\"builder\");\n  print_name(name);\n  println!(\"{}\", name);\n}",
+    "solution": "fn main() {\n  let name = String::from(\"builder\");\n  print_name(&name);\n  println!(\"{}\", name);\n}\n\nfn print_name(name: &String) {\n  println!(\"{}\", name);\n}",
+    "hints": [
+      "In Rust, passing a String to a function moves its ownership.",
+      "Use & to create a reference (borrow) instead of moving.",
+      "The function signature must also reflect that it accepts a reference (&String)."
+    ]
+  },
+  {
+    "id": 5,
+    "language": "JavaScript",
+    "title": "Array Alchemy",
+    "type": "Micro Quest",
+    "difficulty": "Easy",
+    "xp": 30,
+    "prompt": "Filter an array of numbers to keep only those greater than 10.",
+    "starterCode": "const nums = [5, 12, 8, 130, 44]\nconst filtered = nums.filter(n => /* your code */)",
+    "solution": "const nums = [5, 12, 8, 130, 44]\nconst filtered = nums.filter(n => n > 10)",
+    "hints": [
+      "The .filter() method takes a callback function.",
+      "The callback should return true for elements you want to keep.",
+      "Use a simple comparison: n > 10"
+    ]
+  },
+  {
+    "id": 6,
+    "language": "Python",
+    "title": "The Loop of Infinity",
+    "type": "Build Quest",
+    "difficulty": "Medium",
+    "xp": 45,
+    "prompt": "Write a for loop that calculates the sum of all numbers from 1 to 100.",
+    "starterCode": "total = 0\n# write your loop here\nprint(total)",
+    "solution": "total = 0\nfor i in range(1, 101):\n    total += i\nprint(total)",
+    "hints": [
+      "The range(1, 101) function generates numbers from 1 up to (but not including) 101.",
+      "Use 'for i in range(...):' to iterate.",
+      "Add 'i' to the total variable in each iteration."
+    ]
+  },
+  {
+    "id": 7,
+    "language": "React",
+    "title": "Synchronize with the API Oracle",
+    "type": "Build Quest",
+    "difficulty": "Hard",
+    "xp": 75,
+    "prompt": "Fetch data from an API inside a useEffect hook and store it in state.",
+    "starterCode": "const [data, setData] = useState(null)\nuseEffect(() => {\n  // Fetch from 'https://api.example.com/data'\n}, [])",
+    "solution": "const [data, setData] = useState(null)\nuseEffect(() => {\n  fetch('https://api.example.com/data')\n    .then(res => res.json())\n    .then(json => setData(json))\n}, [])",
+    "hints": [
+      "useEffect allows you to perform side effects like fetching data.",
+      "The empty dependency array [] ensures the effect runs only once on mount.",
+      "Use fetch() and chain .then() calls to parse and save the JSON data."
+    ]
+  },
+  {
+    "id": 8,
+    "language": "SQL",
+    "title": "The Query of Discernment",
+    "type": "Micro Quest",
+    "difficulty": "Easy",
+    "xp": 35,
+    "prompt": "Select all columns from the 'users' table where the age is at least 18.",
+    "starterCode": "SELECT * FROM users WHERE /* your code */",
+    "solution": "SELECT * FROM users WHERE age >= 18",
+    "hints": [
+      "Use the WHERE clause to filter results.",
+      "The 'greater than or equal to' operator is >=.",
+      "Reference the 'age' column directly."
+    ]
+  },
+  {
+    "id": 9,
+    "language": "TypeScript",
+    "title": "Strict Type Summoning",
+    "type": "UI Quest",
+    "difficulty": "Medium",
+    "xp": 50,
+    "prompt": "Define an interface for a 'User' with 'id' (number), 'name' (string), and optional 'email' (string).",
+    "starterCode": "interface User {\n  // define properties here\n}",
+    "solution": "interface User {\n  id: number;\n  name: string;\n  email?: string;\n}",
+    "hints": [
+      "Interfaces define the shape of an object.",
+      "Use propertyName: type syntax.",
+      "Add a question mark (?) after the property name to make it optional."
+    ]
+  },
+  {
+    "id": 10,
+    "language": "HTML/CSS",
+    "title": "The Glassmorphic Glow",
+    "type": "UI Quest",
+    "difficulty": "Easy",
+    "xp": 30,
+    "prompt": "Apply a backdrop blur of 10px and a white background with 10% opacity to a div.",
+    "starterCode": "<div style=\"/* add styles here */\">Glass</div>",
+    "solution": "<div style=\"backdrop-filter: blur(10px); background: rgba(255, 255, 255, 0.1);\">Glass</div>",
+    "hints": [
+      "Use backdrop-filter for background blurring.",
+      "Use rgba() for transparent colors.",
+      "background: rgba(255, 255, 255, 0.1) creates a 10% opaque white."
+    ]
+  },
+  {
+    "id": 11,
+    "language": "Node.js",
+    "title": "The Server Whisperer",
+    "type": "Build Quest",
+    "difficulty": "Medium",
+    "xp": 50,
+    "prompt": "Create a basic Express server that listens on port 3000 and has a /ping route.",
+    "starterCode": "const express = require('express')\nconst app = express()\n// add route and listen",
+    "solution": "const express = require('express')\nconst app = express()\napp.get('/ping', (req, res) => res.send('pong'))\napp.listen(3000)",
+    "hints": [
+      "Use app.get(path, callback) to define routes.",
+      "The callback receives (req, res).",
+      "Use app.listen(port) to start the server."
+    ]
+  },
+  {
+    "id": 12,
+    "language": "Go",
+    "title": "Concurrency Flow",
+    "type": "Micro Quest",
+    "difficulty": "Hard",
+    "xp": 80,
+    "prompt": "Launch a function as a goroutine and use a channel to wait for its completion.",
+    "starterCode": "ch := make(chan bool)\n// launch goroutine here\n<-ch",
+    "solution": "ch := make(chan bool)\ngo func() {\n  // do work\n  ch <- true\n}()\n<-ch",
+    "hints": [
+      "Use the 'go' keyword before a function call to start a goroutine.",
+      "Channels communicate between goroutines.",
+      "Sending to a channel is ch <- value; receiving is <-ch."
+    ]
+  },
+  {
+    "id": 13,
+    "language": "JavaScript",
+    "title": "异步 (Async) Mastery",
+    "type": "Build Quest",
+    "difficulty": "Medium",
+    "xp": 45,
+    "prompt": "Wait for 1 second using a Promise and then print 'Done'.",
+    "starterCode": "async function run() {\n  // wait 1000ms\n  console.log('Done')\n}",
+    "solution": "async function run() {\n  await new Promise(resolve => setTimeout(resolve, 1000))\n  console.log('Done')\n}",
+    "hints": [
+      "Use 'await' with a Promise to pause execution.",
+      "setTimeout can be wrapped in a Promise.",
+      "setTimeout(resolve, ms) will call the resolve function after ms."
+    ]
+  },
+  {
+    "id": 14,
+    "language": "Python",
+    "title": "Data Alchemist Parser",
+    "type": "UI Quest",
+    "difficulty": "Hard",
+    "xp": 85,
+    "prompt": "Parse a JSON string and extract the value of the 'key' property using the 'json' module.",
+    "starterCode": "import json\ndata_str = '{\"key\": \"victory\"}'\n# extract value",
+    "solution": "import json\ndata_str = '{\"key\": \"victory\"}'\ndata = json.loads(data_str)\nval = data['key']",
+    "hints": [
+      "Use json.loads() to convert a string into a dictionary.",
+      "Dictionaries in Python use key-based access: dict['key'].",
+      "Ensure you've imported the json module first."
+    ]
+  }
+]

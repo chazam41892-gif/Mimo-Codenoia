@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Codenoia: Coding Forge",
+  "description": "A dopamine-heavy coding academy where learners grow their Brain Rank, unlock languages, and train with HaChazal — the elite AI coding coach of the Codenoia forge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI Coaching",
+    "Gamified Learning",
+    "Progress Tracking"
+  ]
+}
